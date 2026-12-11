@@ -1,0 +1,632 @@
+{
+  "source": "raw",
+  "modelName": "gemini",
+  "designWidth": 3840,
+  "designHeight": 2160,
+  "modelScale": 1,
+  "ledgeY": 2005,
+  "headCenter": [
+    1920,
+    1046.7
+  ],
+  "bottomBar": {
+    "color": "#DDE1E6",
+    "heightRatio": 0.072
+  },
+  "eyeBounds": {
+    "maxOffsetX": 26,
+    "maxOffsetY": 16
+  },
+  "headpatZone": {
+    "x": 1670,
+    "y": 411,
+    "width": 500,
+    "height": 230
+  },
+  "layers": {
+    "floating_star_l": {
+      "id": "floating_star_l",
+      "file": "layers/floating_star_l.png",
+      "width": 295,
+      "height": 361,
+      "x": 968,
+      "y": 575,
+      "scale": 0.8,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "parallax": [
+        -0.35,
+        -0.25
+      ]
+    },
+    "floating_star_r": {
+      "id": "floating_star_r",
+      "file": "layers/floating_star_r.png",
+      "width": 473,
+      "height": 566,
+      "x": 2916,
+      "y": 1127,
+      "scale": 0.608,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "parallax": [
+        -0.35,
+        -0.25
+      ]
+    },
+    "cat_tail": {
+      "id": "cat_tail",
+      "file": "layers/cat_tail.png",
+      "width": 1403,
+      "height": 2195,
+      "x": 968,
+      "y": 2048,
+      "scale": 0.5275,
+      "anchor": [
+        0.76,
+        0.96
+      ],
+      "parallax": [
+        -0.45,
+        -0.2
+      ],
+      "spring": {
+        "cols": 6,
+        "rows": 12,
+        "pin": "bottom",
+        "stiffness": 95,
+        "damping": 7.5,
+        "maxOffset": 170,
+        "wind": 18
+      },
+      "scaleY": 0.51,
+      "scaleX": 0.545
+    },
+    "back_hair_l": {
+      "id": "back_hair_l",
+      "file": "layers/back_hair_l.png",
+      "width": 1325,
+      "height": 2080,
+      "x": 1811,
+      "y": 876,
+      "scale": 1.96,
+      "anchor": [
+        0.86,
+        0.08
+      ],
+      "parallax": [
+        -0.65,
+        -0.35
+      ],
+      "spring": {
+        "cols": 6,
+        "rows": 10,
+        "pin": "top",
+        "stiffness": 115,
+        "damping": 8.5,
+        "maxOffset": 140,
+        "wind": 36
+      }
+    },
+    "back_hair_r": {
+      "id": "back_hair_r",
+      "file": "layers/back_hair_r.png",
+      "width": 1325,
+      "height": 2080,
+      "x": 2029,
+      "y": 876,
+      "scale": 1.96,
+      "anchor": [
+        0.14,
+        0.08
+      ],
+      "parallax": [
+        -0.65,
+        -0.35
+      ],
+      "spring": {
+        "cols": 6,
+        "rows": 10,
+        "pin": "top",
+        "stiffness": 115,
+        "damping": 8.5,
+        "maxOffset": 140,
+        "wind": 36
+      }
+    },
+    "body": {
+      "id": "body",
+      "file": "layers/body.png",
+      "width": 2267,
+      "height": 1319,
+      "x": 1920,
+      "y": 1698.9,
+      "scale": 0.6375,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "parallax": [
+        0.2,
+        0.12
+      ],
+      "scaleX": 0.64,
+      "scaleY": 0.635
+    },
+    "face_base": {
+      "id": "face_base",
+      "file": "layers/face_base.png",
+      "width": 1224,
+      "height": 1349,
+      "x": 0,
+      "y": -39,
+      "scale": 0.6325,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "parallax": [
+        0.45,
+        0.35
+      ],
+      "scaleX": 0.635,
+      "scaleY": 0.63
+    },
+    "blush": {
+      "id": "blush",
+      "file": "layers/blush.png",
+      "width": 840,
+      "height": 315,
+      "x": 0,
+      "y": 80.8,
+      "scale": 0.64,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "parallax": [
+        0.55,
+        0.42
+      ]
+    },
+    "eye_l_sclera": {
+      "id": "eye_l_sclera",
+      "file": "layers/eye_l_sclera.png",
+      "width": 326,
+      "height": 242,
+      "x": -198,
+      "y": 13,
+      "scale": 0.5798,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "parallax": [
+        0.65,
+        0.48
+      ],
+      "scaleY": 0.57,
+      "scaleX": 0.5896
+    },
+    "eye_r_sclera": {
+      "id": "eye_r_sclera",
+      "file": "layers/eye_r_sclera.png",
+      "width": 326,
+      "height": 242,
+      "x": 198,
+      "y": 13,
+      "scale": 0.5798,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "parallax": [
+        0.65,
+        0.48
+      ],
+      "scaleX": 0.5896,
+      "scaleY": 0.57
+    },
+    "eye_l_iris": {
+      "id": "eye_l_iris",
+      "file": "layers/eye_l_iris.png",
+      "width": 258,
+      "height": 310,
+      "x": -183,
+      "y": 3,
+      "scale": 0.5268,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "parallax": [
+        0.6,
+        0.45
+      ],
+      "scaleX": 0.505,
+      "scaleY": 0.5485
+    },
+    "eye_r_iris": {
+      "id": "eye_r_iris",
+      "file": "layers/eye_r_iris.png",
+      "width": 259,
+      "height": 310,
+      "x": 183,
+      "y": 3,
+      "scale": 0.5268,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "parallax": [
+        0.6,
+        0.45
+      ],
+      "scaleX": 0.505,
+      "scaleY": 0.5485
+    },
+    "eyes_open_frame": {
+      "id": "eyes_open_frame",
+      "file": "layers/eyes_open_frame.png",
+      "width": 1174,
+      "height": 458,
+      "x": 0,
+      "y": -56,
+      "scale": 0.6154,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "parallax": [
+        0.65,
+        0.48
+      ],
+      "scaleX": 0.6107,
+      "scaleY": 0.62
+    },
+    "eyes_closed": {
+      "id": "eyes_closed",
+      "file": "layers/eyes_closed.png",
+      "width": 1085,
+      "height": 396,
+      "x": 0,
+      "y": -65.5,
+      "scale": 0.646,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "parallax": [
+        0.65,
+        0.48
+      ],
+      "scaleX": 0.602,
+      "scaleY": 0.69
+    },
+    "eyes_happy": {
+      "id": "eyes_happy",
+      "file": "layers/eyes_happy.png",
+      "width": 1060,
+      "height": 378,
+      "x": 0,
+      "y": -67.5,
+      "scale": 0.654,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "parallax": [
+        0.65,
+        0.48
+      ],
+      "scaleX": 0.608,
+      "scaleY": 0.7
+    },
+    "mouth_default": {
+      "id": "mouth_default",
+      "file": "layers/mouth_default.png",
+      "width": 217,
+      "height": 51,
+      "x": 0,
+      "y": 216,
+      "scale": 0.645,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "parallax": [
+        0.62,
+        0.46
+      ],
+      "scaleX": 0.67,
+      "scaleY": 0.62
+    },
+    "mouth_happy": {
+      "id": "mouth_happy",
+      "file": "layers/mouth_happy.png",
+      "width": 250,
+      "height": 161,
+      "x": 0,
+      "y": 234,
+      "scale": 0.6,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "parallax": [
+        0.62,
+        0.46
+      ]
+    },
+    "ear_l": {
+      "id": "ear_l",
+      "file": "layers/ear_l.png",
+      "width": 404,
+      "height": 557,
+      "x": -316,
+      "y": -331,
+      "scale": 1,
+      "anchor": [
+        0.66,
+        0.92
+      ],
+      "parallax": [
+        0.82,
+        0.58
+      ],
+      "spring": {
+        "cols": 5,
+        "rows": 6,
+        "pin": "bottom",
+        "stiffness": 190,
+        "damping": 10,
+        "maxOffset": 52,
+        "wind": 7
+      }
+    },
+    "ear_r": {
+      "id": "ear_r",
+      "file": "layers/ear_r.png",
+      "width": 404,
+      "height": 570,
+      "x": 316,
+      "y": -323,
+      "scale": 1,
+      "anchor": [
+        0.34,
+        0.92
+      ],
+      "parallax": [
+        0.82,
+        0.58
+      ],
+      "spring": {
+        "cols": 5,
+        "rows": 6,
+        "pin": "bottom",
+        "stiffness": 190,
+        "damping": 10,
+        "maxOffset": 52,
+        "wind": 7
+      }
+    },
+    "side_hair_l": {
+      "id": "side_hair_l",
+      "file": "layers/side_hair_l.png",
+      "width": 949,
+      "height": 1474,
+      "x": -320,
+      "y": -365,
+      "scale": 1.4775,
+      "anchor": [
+        0.78,
+        0.14
+      ],
+      "parallax": [
+        0.75,
+        0.52
+      ],
+      "spring": {
+        "cols": 5,
+        "rows": 10,
+        "pin": "top",
+        "stiffness": 135,
+        "damping": 9,
+        "maxOffset": 115,
+        "wind": 28
+      },
+      "scaleY": 1.48,
+      "scaleX": 1.475
+    },
+    "side_hair_r": {
+      "id": "side_hair_r",
+      "file": "layers/side_hair_r.png",
+      "width": 862,
+      "height": 1471,
+      "x": 291,
+      "y": -360,
+      "scale": 1.4625,
+      "anchor": [
+        0.22,
+        0.14
+      ],
+      "parallax": [
+        0.75,
+        0.52
+      ],
+      "spring": {
+        "cols": 5,
+        "rows": 10,
+        "pin": "top",
+        "stiffness": 135,
+        "damping": 9,
+        "maxOffset": 115,
+        "wind": 28
+      },
+      "scaleX": 1.465,
+      "scaleY": 1.46
+    },
+    "front_side_hair_l": {
+      "id": "front_side_hair_l",
+      "file": "layers/front_side_hair_l.png",
+      "width": 949,
+      "height": 1474,
+      "x": -320,
+      "y": -365,
+      "scale": 1.4775,
+      "anchor": [
+        0.78,
+        0.14
+      ],
+      "parallax": [
+        0.75,
+        0.52
+      ],
+      "spring": {
+        "cols": 5,
+        "rows": 10,
+        "pin": "top",
+        "stiffness": 135,
+        "damping": 9,
+        "maxOffset": 115,
+        "wind": 28
+      },
+      "scaleY": 1.48,
+      "scaleX": 1.475
+    },
+    "front_side_hair_r": {
+      "id": "front_side_hair_r",
+      "file": "layers/front_side_hair_r.png",
+      "width": 862,
+      "height": 1471,
+      "x": 291,
+      "y": -360,
+      "scale": 1.4625,
+      "anchor": [
+        0.22,
+        0.14
+      ],
+      "parallax": [
+        0.75,
+        0.52
+      ],
+      "spring": {
+        "cols": 5,
+        "rows": 10,
+        "pin": "top",
+        "stiffness": 135,
+        "damping": 9,
+        "maxOffset": 115,
+        "wind": 28
+      },
+      "scaleX": 1.465,
+      "scaleY": 1.46
+    },
+    "front_hair": {
+      "id": "front_hair",
+      "file": "layers/front_hair.png",
+      "width": 751,
+      "height": 595,
+      "x": 5,
+      "y": -648,
+      "scale": 1.7325,
+      "anchor": [
+        0.47,
+        0.08
+      ],
+      "parallax": [
+        0.88,
+        0.6
+      ],
+      "spring": {
+        "cols": 12,
+        "rows": 12,
+        "pin": "top",
+        "stiffness": 165,
+        "damping": 10.5,
+        "maxOffset": 72,
+        "wind": 16,
+        "rigidRegion": {
+          "u0": 0.68,
+          "v0": 0.19,
+          "u1": 1,
+          "v1": 0.7,
+          "sway": 0.05,
+          "feather": 0.15
+        }
+      },
+      "scaleY": 1.75,
+      "scaleX": 1.715
+    },
+    "ahoge": {
+      "id": "ahoge",
+      "file": "layers/ahoge.png",
+      "width": 395,
+      "height": 392,
+      "x": -4,
+      "y": -641,
+      "scale": 0.7825,
+      "anchor": [
+        0.24,
+        0.92
+      ],
+      "parallax": [
+        0.95,
+        0.65
+      ],
+      "spring": {
+        "cols": 4,
+        "rows": 7,
+        "pin": "bottom",
+        "stiffness": 120,
+        "damping": 6,
+        "maxOffset": 110,
+        "wind": 34
+      },
+      "scaleX": 0.76,
+      "scaleY": 0.805
+    },
+    "hand_l": {
+      "id": "hand_l",
+      "file": "layers/hand_l.png",
+      "width": 530,
+      "height": 348,
+      "x": 1107,
+      "y": 2006,
+      "scale": 0.71,
+      "anchor": [
+        0.5,
+        0.42
+      ],
+      "parallax": [
+        0.12,
+        0.08
+      ],
+      "scaleX": 0.71,
+      "scaleY": 0.71
+    },
+    "hand_r": {
+      "id": "hand_r",
+      "file": "layers/hand_r.png",
+      "width": 527,
+      "height": 347,
+      "x": 2733,
+      "y": 2006,
+      "scale": 0.7125,
+      "anchor": [
+        0.5,
+        0.42
+      ],
+      "parallax": [
+        0.12,
+        0.08
+      ],
+      "scaleX": 0.72,
+      "scaleY": 0.705
+    }
+  }
+}
